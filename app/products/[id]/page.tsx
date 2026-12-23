@@ -11,7 +11,7 @@ export default async function ProductPage({params}:any) {
   <>
   <h1>Product id:{product.id}</h1>
   <div>Product name:{product.name}</div>
-  <AddToCart productName={product.name}/>
+  <AddToCart productName={product.name} price={product.price}/>
   </>
   )
 }
